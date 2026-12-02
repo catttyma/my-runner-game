@@ -330,12 +330,12 @@ export function setPursuerOpacity(opacity) {
 // ───────────── 角色模型（靜態模型＋程序化動作） ─────────────
 // 玩家：models/player/player.glb（ZYRETHIA，由原始 72MB 模型減面壓縮而成）
 // 怪物：models/death/source/Horsemen_Sketchfab_1.fbx（死神騎士＋戰馬）
-export const PLAYER_MODEL_URL = './models/player/player.glb';
+export const PLAYER_MODEL_URL = './example_models/player/player.glb';
 export const PLAYER_HEIGHT = 1.9;
 export const CHARACTER_PIVOT = PLAYER_HEIGHT / 2;   // 翻滾特技以腰部為軸心
 export const MONSTER_HEIGHT = 2.7;
-const MONSTER_MODEL_URL = './models/death/source/Horsemen_Sketchfab_1.fbx';
-const MONSTER_TEXTURE_DIR = './models/death/textures/';
+const MONSTER_MODEL_URL = './example_models/death/source/Horsemen_Sketchfab_1.fbx';
+const MONSTER_TEXTURE_DIR = './example_models/death/textures/';
 
 let poseRig = null;          // 玩家整體姿勢層（腳底為軸心：側身滑桿、飛行前傾）
 let pursuerRig = null;       // 怪物整體層
