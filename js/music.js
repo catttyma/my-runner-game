@@ -6,8 +6,7 @@ import { savedData, saveProgress } from './storage.js';
 import { setMusicDriver, startSynthBGM, stopSynthBGM } from './audio.js';
 
 export const TRACKS = [
-    { file: './assets/music/plus-vibe.mp3', title: 'PLUS VIBE', artist: 'LXNGVX, DJ FKU, Skorde' },
-    { file: './assets/music/dna.mp3', title: 'DNA', artist: 'LXNGVX, VISXGE' }
+    { file: './assets/music/Mortals Funk Remix _ NCS - Copyright Free Music.mp3', title: 'Mortals Funk Remix', artist: 'LXNGVX, Warriyo' }
 ];
 const VOLUME = 0.8;
 let musicLevel = 0.7;
